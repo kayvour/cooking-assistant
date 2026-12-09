@@ -1,4 +1,4 @@
-# Cooking Assistant 
+# Sous
 
 <p align="center">
   <img src="https://img.shields.io/badge/release-coming%20soon-blueviolet?style=flat-square">
@@ -12,7 +12,7 @@
 </p>
 
 ---
-📄 Full changelog → [`CHANGELOG.md`](./CHANGELOG.md)
+📄 Full changelog → [`changelog.md`](./changelog.md)
 
 A Flask-based web app that scrapes recipes from URLs and guides you hands-free through cooking with voice-controlled, step-by-step instructions.
 
@@ -24,7 +24,7 @@ A Flask-based web app that scrapes recipes from URLs and guides you hands-free t
 ---
 
 ## 📝 What It Does
-Cooking Assistant helps you cook smarter by:
+Sous helps you cook smarter by:
 
 - Scraping recipes from user-provided URLs using [`recipe_scrapers`](https://pypi.org/project/recipe-scrapers/)
 - Displaying ingredient lists and instructions.

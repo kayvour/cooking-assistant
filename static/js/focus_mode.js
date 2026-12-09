@@ -362,7 +362,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const smartTimer = new SmartTimer();
   window.smartTimer = smartTimer; // Make it globally accessible for onclick events
 
-  // --- Focus Mode Cooking Assistant Logic (your existing code) ---
+  // --- Sous Focus Mode Logic ---
   const instructions = JSON.parse(document.getElementById("recipe-data").textContent);
   const stepDisplay = document.getElementById("focus-step");
   const prevBtn = document.getElementById("prevBtn");
